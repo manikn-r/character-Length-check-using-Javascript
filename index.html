@@ -1,0 +1,50 @@
+<div class="container">
+    <div class="par-dom">
+        <h2 class="c-title">Character Length Check</h2>
+        <textarea id="textArea" keyup="onKeyUp()" maxlength="200"></textarea>
+        <p class="count">0/200 characters</p>
+        <div class="war-dom hidden">Character limit reached!</div>
+    </div>
+    <script src="script.js"></script>
+</div>
+<style>
+    .c-title, p{
+        color: #FFF;
+    }
+    .c-title{
+        text-align: center;
+        margin: 5px 0;
+    }
+    .hidden{
+        display: none;
+    }
+    .war-dom{
+    color: red;
+    font-weight: bold;
+    }
+    *{
+        padding: 0;
+        margin: 0;
+    }
+    #textArea{
+           width: 400px;
+    height: 300px;
+    border-radius: 5px;
+    /* margin: auto; */
+    padding: 10px;
+    /* margin-top: 10%; */
+    outline: none;
+    border: 1px solid #000; 
+    }
+    .container{
+        display: flex;
+    height: 100%;
+    align-items: center;
+    justify-content: center;
+    background-color: #8458B3;
+    }
+    .count{
+            margin: 5px 0;
+    font-weight: bold;
+    }
+</style>
